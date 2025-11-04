@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — Perfect Touch Family Salon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="logo"></span>
+      <span class="name">Perfect Touch</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div id="menu" class="menu">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+      <a class="cta" href="booking.html">Book Now</a>
+    </div>
+  </nav>
+
+  <main id="main" class="container section">
+    <div class="kicker">Our services</div>
+    <h1 class="title">Everything you need for a fresh look</h1>
+    <p class="muted">Pricing may vary by hair length & skin type. Ask for today’s offers.</p>
+
+    <div class="grid cards cols-3 svc-cards">
+      <div class="card svc" data-modal="svc1">
+        <h3>Basic Haircut</h3>
+        <p class="muted">Men ₹199 • Women ₹299 • Kids ₹149</p>
+        <button class="btn tiny">Learn more</button>
+      </div>
+      <div class="card svc" data-modal="svc2">
+        <h3>Advanced Styling</h3>
+        <p class="muted">Layers, step cut, blow-dry · from ₹499</p>
+        <button class="btn tiny">Learn more</button>
+      </div>
+      <div class="card svc" data-modal="svc3">
+        <h3>Color & Highlights</h3>
+        <p class="muted">Global, streaks, root touch-up · from ₹899</p>
+        <button class="btn tiny">Learn more</button>
+      </div>
+      <div class="card svc" data-modal="svc4">
+        <h3>Beard & Grooming</h3>
+        <p class="muted">Trim, shave, beard spa · from ₹99</p>
+        <button class="btn tiny">Learn more</button>
+      </div>
+      <div class="card svc" data-modal="svc5">
+        <h3>Facials</h3>
+        <p class="muted">Fruit, charcoal, detan, bridal · ₹699–₹1999</p>
+        <button class="btn tiny">Learn more</button>
+      </div>
+      <div class="card svc" data-modal="svc6">
+        <h3>Spa & Massage</h3>
+        <p class="muted">Head massage & scalp spa · from ₹399</p>
+        <button class="btn tiny">Learn more</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Simple Modals -->
+  <div class="modal" id="svc1" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close" aria-label="Close">×</button>
+      <h3>Basic Haircut</h3>
+      <p>Consultation, wash (on request), precision cut & quick finish. Kids-friendly.</p>
+    </div>
+  </div>
+  <div class="modal" id="svc2" aria-hidden="true"><div class="modal-card"><button class="close">×</button><h3>Advanced Styling</h3><p>Layers, step cut, blow-dry and occasion styling with heat protection.</p></div></div>
+  <div class="modal" id="svc3" aria-hidden="true"><div class="modal-card"><button class="close">×</button><h3>Color & Highlights</h3><p>Ammonia-free options, strand test and post-color care guidance.</p></div></div>
+  <div class="modal" id="svc4" aria-hidden="true"><div class="modal-card"><button class="close">×</button><h3>Beard & Grooming</h3><p>Shaping, hot towel, aftershave balm. Hygiene-first tools.</p></div></div>
+  <div class="modal" id="svc5" aria-hidden="true"><div class="modal-card"><button class="close">×</button><h3>Facials</h3><p>Detan, fruit & bridal facials tailored to skin type. Patch test available.</p></div></div>
+  <div class="modal" id="svc6" aria-hidden="true"><div class="modal-card"><button class="close">×</button><h3>Spa & Massage</h3><p>Relaxing head massage with light pressure points & nourishing oils.</p></div></div>
+
+  <a class="wa-fab" href="https://wa.me/919265042858" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+  <footer class="container">© 2025 Perfect Touch Family Salon</footer>
+  <script src="script.js"></script>
+</body>
+</html>
